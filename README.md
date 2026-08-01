@@ -6,9 +6,13 @@ Full Stack Developer | Backend Engineer | Cloud & DevOps Enthusiast
   <img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&size=20&duration=2500&pause=800&color=16a34a&background=fbbf2400&width=760&lines=Building+scalable+backends+%2C+cloud-native+systems+%2C+and+reliable+platforms.;APIs+%7C+Distributed+Systems+%7C+DevOps+%7C+Observability" alt="typing animation" />
 </p>
 
-<!-- System design GIF -->
+<!-- System design GIFs -->
 <p align="center">
-  <img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" alt="Programmer designing system" width="760" />
+  <img src="https://github.com/sindresorhus/sindresorhus/blob/main/welcome-header.gif?raw=true" alt="Programmer designing system - main" width="760" />
+</p>
+
+<p align="center">
+  <img src="https://camo.githubusercontent.com/41935d0f324d6684b781fbd9c63e622d0535df53f8e248ef81bebbffc637188d/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f53576f536b4e36447854737a71494b4571762f67697068792e676966" alt="Programmer designing system - secondary" width="400" />
 </p>
 
 ---
