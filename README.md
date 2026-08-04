@@ -123,11 +123,8 @@ https://github.com/HossamElnagar/LogiCore
 
 ### Project Badges
 
-[![LogiCore Stars](https://img.shields.io/github/stars/HossamElnagar/LogiCore?style=social&label=LogiCore%20Stars&color=16a34a)](https://github.com/HossamElnagar/LogiCore/stargazers)
+[![LogiCore Stars]
 
-[![LogiCore Forks](https://img.shields.io/github/forks/HossamElnagar/LogiCore?style=social&color=fbbf24)](https://github.com/HossamElnagar/LogiCore/network/members)
-
-[![LogiCore Issues](https://img.shields.io/github/issues/HossamElnagar/LogiCore?style=flat&color=16a34a)](https://github.com/HossamElnagar/LogiCore/issues)
 
 ---
 
