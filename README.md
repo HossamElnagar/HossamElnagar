@@ -121,12 +121,6 @@ https://github.com/HossamElnagar/LogiCore
 - Operational Analytics Dashboard
 - Event-driven architecture for scalable services
 
-### Project Badges
-
-[![LogiCore Stars]
-
-
----
 
 ## GitHub Activity
 
