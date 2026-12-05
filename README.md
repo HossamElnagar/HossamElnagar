@@ -1,169 +1,104 @@
-# Hossam Hassan 
-Full Stack Developer | Backend Engineer | Cloud & DevOps Enthusiast   
+In the GitHub repository `HossamElnagar/HossamElnagar`, replace the entire content of `README.md` with the exact Markdown below and commit the changes:
 
-[![Profile Views](https://komarev.com/ghpvc/?username=HossamElnagar&color=16a34a)](https://github.com/HossamElnagar)
+<div align="center">
 
-<p align="center"> 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&size=20&duration=2500&pause=800&color=16a34a&background=fbbf2400&width=760&lines=Building+scalable+backends+%2C+cloud-native+systems+%2C+and+reliable+platforms.;APIs+%7C+Distributed+Systems+%7C+DevOps+%7C+Observability" alt="typing animation" /> 
-</p> 
+# Hossam Hassan
+### DevOps & Cloud Engineer | Backend & Distributed Systems
 
-<p align="center"> 
-  <img src="https://github.com/sindresorhus/sindresorhus/blob/main/welcome-header.gif?raw=true" alt="Programmer designing system" width="760" /> 
-</p> 
+[![Profile Views](https://komarev.com/ghpvc/?username=HossamElnagar&color=16a34a&style=flat-square)](https://github.com/HossamElnagar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hossam-hassan-b632933a5/)
+[![Email](https://img.shields.io/badge/Email-hossam7009%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hossam7009@gmail.com)
 
-<p align="center"> 
-  <img src="https://camo.githubusercontent.com/41935d0f324d6684b781fbd9c63e622d0535df53f8e248ef81bebbffc637188d/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f53576f536b4e36447854737a71494b4571762f67697068792e676966" alt="Programming animation" width="400" /> 
-</p> 
-
----
-
-## About Me 
-
-I’m Hossam Hassan — a pragmatic software engineer with a strong focus on backend systems, cloud-native architectures, and production-grade delivery. I transitioned into software engineering driven by a curiosity for distributed systems and automation.
-
-I design and build scalable APIs, event-driven services, and robust CI/CD pipelines. I prioritize secure coding and API security while applying DevOps principles to reduce friction between development and operations.
-
-I enjoy transforming complex requirements into maintainable architectures and automating deployments and observability across cloud environments.
-
----
-
-## Technical Snapshot 
-
-- Core focus: Backend Engineering, Full Stack Web, Cloud & DevOps, Scalable API Design, System Architecture
-- Certification: AWS Certified Cloud Practitioner
-
-### Tech Stack
-
-<p align="left"> 
-  <img alt="tech icons" src="https://skillicons.dev/icons?i=js,ts,react,redux,html,css,tailwind,nodejs,express,mongodb,postgres,python,cpp,docker,kubernetes,terraform,aws,github,githubactions" /> 
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&size=19&duration=2500&pause=800&color=16a34a&center=true&vCenter=true&width=760&lines=Building+resilient+cloud+infrastructure%2C+CI%2FCD+pipelines+%26+scalable+APIs.;AWS+%7C+Terraform+%7C+Kubernetes+(EKS)+%7C+Docker+%7C+Observability" alt="Typing Animation" />
 </p>
 
-### Key Skills
-
-![Languages](https://img.shields.io/badge/Languages-JS%20|%20TS%20|%20Python%20|%20C++-16a34a?style=flat&logo=programming)
-
-![Frontend](https://img.shields.io/badge/Frontend-React%20%7C%20Tailwind-fbbf24?style=flat&logo=react)
-
-![Backend](https://img.shields.io/badge/Backend-Node.js%20%7C%20Express-16a34a?style=flat&logo=node.js)
-
-![Databases](https://img.shields.io/badge/Databases-MongoDB%20%7C%20SQL-fbbf24?style=flat&logo=mongodb)
-
-![Cloud & DevOps](https://img.shields.io/badge/Cloud%20%26%20DevOps-AWS%20%7C%20Docker%20%7C%20K8s%20%7C%20Terraform-16a34a?style=flat&logo=aws)
+</div>
 
 ---
 
-## Certification 
+## About Me
 
-[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-fbbf24?style=for-the-badge&logo=amazonaws)](https://cp.certmetrics.com/amazon/en/public/verify/credential/e738a4230af147fc80c3f9f94df86b47)
+I am a Cloud & DevOps Engineer with a strong foundation in backend engineering, production-grade automation, and cloud-native architectures. Holding both the **AWS Certified Developer – Associate** and **AWS Certified Cloud Practitioner** certifications, I focus on bridging the gap between application code and reliable infrastructure.
 
-Credential verification:
-
-https://cp.certmetrics.com/amazon/en/public/verify/credential/e738a4230af147fc80c3f9f94df86b47
+- **Infrastructure & Automation:** Provisioning reproducible AWS environments with **Terraform**, orchestrating workloads on **Kubernetes (EKS)** and **Helm**, and building automated **GitHub Actions** CI/CD pipelines.
+- **Observability & Reliability:** Implementing metrics, dashboards, and alerting using **Prometheus** and **Grafana**, alongside writing defensive **Python** and **Bash** automation scripts and clear operational runbooks.
+- **Security-First Mindset:** Applying least-privilege IAM, secret management (AWS Secrets Manager / IRSA), container hardening, and DevSecOps gates (Trivy, SonarQube) across the delivery lifecycle.
 
 ---
 
-# Featured Project
+## Certifications
 
-## LogiCore — Cloud-Native Event-Driven SaaS for Logistics
+<div align="center">
 
-Repository:
+[![AWS Certified Developer – Associate](https://img.shields.io/badge/AWS%20Certified-Developer%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://cp.certmetrics.com/amazon/en/public/verify/credential/e738a4230af147fc80c3f9f94df86b47)
+&nbsp;
+[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-16a34a?style=for-the-badge&logo=amazonaws&logoColor=white)](https://cp.certmetrics.com/amazon/en/public/verify/credential/e738a4230af147fc80c3f9f94df86b47)
 
-https://github.com/HossamElnagar/LogiCore
+[Verify AWS Credentials](https://cp.certmetrics.com/amazon/en/public/verify/credential/e738a4230af147fc80c3f9f94df86b47)
 
-### Overview
+</div>
 
-- Cloud-native, event-driven SaaS platform designed to streamline logistics operations.
-- Built with focus on scalability, resilience, real-time communication, and auditability.
-- Designed using modern backend architecture and DevOps practices.
+---
 
-### Technologies
+## Tech Stack & Core Skills
 
-**Frontend**
-- React.js
-- TypeScript
-- Tailwind CSS
+<p align="center">
+  <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=aws,terraform,kubernetes,docker,linux,bash,python,githubactions,github,prometheus,grafana,nodejs,express,ts,js,react,postgres,mongodb,nginx" />
+</p>
 
-**Backend**
-- Node.js
-- Express.js
-- TypeScript
-- Socket.IO
+| Domain | Technologies & Practices |
+| :--- | :--- |
+| **Cloud & IaC** | AWS (EKS, EC2, VPC, IAM, S3, RDS, Secrets Manager, CloudWatch), Terraform (Modules, Remote State, Drift Detection) |
+| **Containers & Orchestration** | Docker (Multi-stage, Non-root), Kubernetes (EKS, RBAC, NetworkPolicies, HPA), Helm |
+| **CI/CD & DevSecOps** | GitHub Actions, Automated Testing, SonarQube (SAST), Trivy (Container/IaC Scanning), OIDC Auth |
+| **Observability & Scripting** | Prometheus, Grafana, Python (`boto3`, `requests`, log parsing), Defensive Bash (`set -euo pipefail`) |
+| **Backend & Databases** | Node.js, Express.js, TypeScript, REST APIs, PostgreSQL, MongoDB, Socket.IO |
 
-**Database**
-- MongoDB
-- Mongoose
-- SQL for analytics scenarios
+---
 
-**Infrastructure**
-- Docker
-- Terraform
-- AWS
+## Featured Projects
 
-**DevOps**
-- GitHub Actions
-- CI/CD Pipelines
-- Container Registry
+### 1. LeaveTrack — Production-Grade Cloud-Native Platform on AWS EKS
+- **Architecture & IaC:** Provisioned a multi-AZ AWS VPC, private subnets, NAT Gateways, and an **Amazon EKS** cluster with managed node groups and **RDS** using modular **Terraform**.
+- **GitOps & Delivery:** Built end-to-end **GitHub Actions** CI/CD pipelines integrating **SonarQube** static code analysis, **Trivy** vulnerability scanning, and automated **Helm** deployments.
+- **Security & Observability:** Configured **IAM Roles for Service Accounts (IRSA)**, **AWS Secrets Manager** integration, and full-stack monitoring with **Prometheus** and **Grafana**.
 
-**Security**
-- JWT Authentication
-- Role-Based Access Control (RBAC)
-- OWASP-aware secure development practices
+### 2. LogiCore — Cloud-Native Event-Driven SaaS for Logistics
+- **Repository:** [github.com/HossamElnagar/LogiCore](https://github.com/HossamElnagar/LogiCore)
+- **Overview:** Event-driven logistics management platform featuring real-time shipment/fleet tracking (Socket.IO), audit logging, and operational analytics.
+- **Stack & Ops:** Node.js, Express, TypeScript, React, MongoDB/SQL, containerized with **Docker**, provisioned via **Terraform** on **AWS**, and automated with **GitHub Actions**.
 
-### Features
+---
 
-- Shipment Management
-- Fleet Management
-- Driver Management
-- Incident Management
-- Audit Logs
-- Real-Time Notifications using Socket.IO
-- Timeline Tracking
-- Operational Analytics Dashboard
-- Event-driven architecture for scalable services
+## Engineering Principles
 
+- **Safety & Blast Radius Control:** Review every Terraform plan, enforce least-privilege IAM, and validate changes in staging before production.
+- **Observability by Default:** Instrument services with actionable golden-signal metrics, structured logs, and clear runbooks.
+- **Automate Repeatable Work:** Eliminate manual operational toil using idempotent IaC and fail-fast Python/Bash tooling.
+- **Shift-Left Security:** Catch leaked secrets, misconfigurations, and vulnerable dependencies automatically inside CI pipelines.
+
+---
+
+## Currently Exploring
+
+- **AWS Certified SysOps Administrator – Associate** concepts & production operations
+- Advanced **Kubernetes** networking, ingress controllers, and policy enforcement
+- **FinOps** & cloud cost optimization strategies on AWS
+- Distributed systems reliability & incident response engineering
+
+---
 
 ## GitHub Activity
 
-<p align="center">
-  <img alt="Contribution Calendar" src="https://ghchart.rshah.org/HossamElnagar" />
-</p>
-
-<p align="center">
-  <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=HossamElnagar&theme=dark&hide_border=true&date_format=%5BY%20%5DM.%20j" />
-</p>
+<div align="center">
+  <img alt="Contribution Calendar" src="https://ghchart.rshah.org/16a34a/HossamElnagar" />
+  <br /><br />
+  <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=HossamElnagar&theme=dark&hide_border=true&ring=16a34a&fire=16a34a&currStreakLabel=16a34a&date_format=%5BY%20%5DM.%20j" />
+</div>
 
 ---
 
-## Currently Learning 
-
-- AWS SysOps Administrator concepts
-- AWS Developer Associate concepts
-- Kubernetes Operators and Advanced Patterns
-- System Design & Distributed Systems
-- Event-Driven Architecture
-- CQRS and Observability
-
----
-
-## How I Work / What I Value
-
-- API-first design with clear and versioned contracts
-- Observability by default: logs, metrics, and traces
-- Security-focused development using OWASP best practices
-- Infrastructure as Code and automated deployments
-- Clean, maintainable, and testable code
-- CI/CD automation and reliable delivery pipelines
-
----
-
-## Contact
-
-- Email: hossam7009@gmail.com
-- LinkedIn: https://www.linkedin.com/in/hossam-hassan-b632933a5/
-- GitHub: https://github.com/HossamElnagar
-
----
-
-Thank you for visiting — I build pragmatic, secure, and scalable systems.
-
-If you’re hiring for backend, cloud, or full-stack engineering roles, feel free to reach out.
+<div align="center">
+  <sub>Open to Cloud, DevOps, and Platform Engineering opportunities — feel free to reach out via <a href="mailto:hossam7009@gmail.com">Email</a> or <a href="https://www.linkedin.com/in/hossam-hassan-b632933a5/">LinkedIn</a>.</sub>
+</div>
