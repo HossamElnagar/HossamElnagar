@@ -1,5 +1,3 @@
-In the GitHub repository `HossamElnagar/HossamElnagar`, replace the entire content of `README.md` with the exact Markdown below and commit the changes:
-
 <div align="center">
 
 # Hossam Hassan
