@@ -5,6 +5,7 @@
 
 [![Profile Views](https://komarev.com/ghpvc/?username=HossamElnagar&color=16a34a&style=flat-square)](https://github.com/HossamElnagar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hossam-hassan-b632933a5/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/YOUR_PHONE_NUMBER)
 [![Email](https://img.shields.io/badge/Email-hossam7009%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hossam7009@gmail.com)
 
 <p>
@@ -33,7 +34,7 @@ I am a Cloud & DevOps Engineer with a strong foundation in backend and full-stac
 
 <div align="center">
 
-[![AWS Certified Developer – Associate](https://img.shields.io/badge/AWS%20Certified-Developer%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://cp.certmetrics.com/amazon/en/public/verify/credential/YOUR_DEVELOPER_ASSOCIATE_ID)
+[![AWS Certified Developer – Associate](https://img.shields.io/badge/AWS%20Certified-Developer%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://cp.certmetrics.com/amazon/en/public/verify/credential/7ffd3a6a4038460f827149fbe677b5ef)
 &nbsp;
 [![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-16a34a?style=for-the-badge&logo=amazonaws&logoColor=white)](https://cp.certmetrics.com/amazon/en/public/verify/credential/e738a4230af147fc80c3f9f94df86b47)
 
@@ -101,6 +102,25 @@ I am a Cloud & DevOps Engineer with a strong foundation in backend and full-stac
 
 ---
 
+## Let's Connect
+
 <div align="center">
-  <sub>Open to Cloud, DevOps, and Platform Engineering opportunities — feel free to reach out via <a href="mailto:hossam7009@gmail.com">Email</a> or <a href="https://www.linkedin.com/in/hossam-hassan-b632933a5/">LinkedIn</a>.</sub>
+
+Open to **Cloud**, **DevOps**, **Platform Engineering**, and **Backend/Full Stack** opportunities — feel free to reach out!
+
+<br />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hossam%20Hassan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hossam-hassan-b632933a5/)
+&nbsp;
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Message%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/YOUR_PHONE_NUMBER)
+&nbsp;
+[![Email](https://img.shields.io/badge/Email-hossam7009%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hossam7009@gmail.com)
+&nbsp;
+[![GitHub](https://img.shields.io/badge/GitHub-HossamElnagar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HossamElnagar)
+
+- **WhatsApp:** [wa.me](https://wa.me/201026537932)
+- **Email:** [hossam7009@gmail.com](mailto:hossam7009@gmail.com)
+- **LinkedIn:** [linkedin.com/in/hossam-hassan-b632933a5](https://www.linkedin.com/in/hossam-hassan-b632933a5/)
+- **GitHub:** [github.com/HossamElnagar](https://github.com/HossamElnagar)
+
 </div>
