@@ -39,7 +39,7 @@ I am a Cloud & DevOps Engineer with a strong foundation in backend and full-stac
 &nbsp;
 [![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-16a34a?style=for-the-badge&logo=amazonaws&logoColor=white)](https://cp.certmetrics.com/amazon/en/public/verify/credential/e738a4230af147fc80c3f9f94df86b47)
 
-[Verify Developer Associate](https://cp.certmetrics.com/amazon/en/public/verify/credential/YOUR_DEVELOPER_ASSOCIATE_ID) &nbsp;|&nbsp; [Verify Cloud Practitioner](https://cp.certmetrics.com/amazon/en/public/verify/credential/e738a4230af147fc80c3f9f94df86b47)
+[Verify Developer Associate](https://cp.certmetrics.com/amazon/en/public/verify/credential/7ffd3a6a4038460f827149fbe677b5ef) &nbsp;|&nbsp; [Verify Cloud Practitioner](https://cp.certmetrics.com/amazon/en/public/verify/credential/e738a4230af147fc80c3f9f94df86b47)
 
 </div>
 
@@ -54,4 +54,55 @@ I am a Cloud & DevOps Engineer with a strong foundation in backend and full-stac
 | Domain | Technologies & Practices |
 | :--- | :--- |
 | **Cloud & IaC** | AWS (EKS, EC2, VPC, IAM, S3, RDS, Secrets Manager, CloudWatch), Terraform (Modules, Remote State, Drift Detection) |
-| **Containers & Orchestration** | Docker (Multi-stage, Non-root
+| **Containers & Orchestration** | Docker (Multi-stage, Non-root), Kubernetes (EKS, RBAC, NetworkPolicies, HPA), Helm |
+| **CI/CD & DevSecOps** | GitHub Actions, Automated Testing, SonarQube (SAST), Trivy (Container/IaC Scanning), OIDC Auth |
+| **Observability & Scripting** | Prometheus, Grafana, Python (`boto3`, `requests`, log parsing), Defensive Bash (`set -euo pipefail`) |
+| **Full Stack & Backend** | NestJS, Next.js, Node.js, TypeScript, REST APIs, PostgreSQL, MongoDB |
+
+---
+
+## Featured Projects
+
+### 1. LeaveTrack — Production-Grade Cloud-Native Platform on AWS EKS
+- **Architecture & IaC:** Provisioned a multi-AZ AWS VPC, private subnets, NAT Gateways, and an **Amazon EKS** cluster with managed node groups and **RDS** using modular **Terraform**.
+- **GitOps & Delivery:** Built end-to-end **GitHub Actions** CI/CD pipelines integrating **SonarQube** static code analysis, **Trivy** vulnerability scanning, and automated **Helm** deployments.
+- **Security & Observability:** Configured **IAM Roles for Service Accounts (IRSA)**, **AWS Secrets Manager** integration, and full-stack monitoring with **Prometheus** and **Grafana**.
+
+### 2. SAMS — AI-Powered Student Complaints & Ticketing System
+- **Overview:** Full-stack enterprise complaint management and automated routing platform built for Sadat Academy to streamline ticket resolution and administrative tracking.
+- **Stack & Architecture:** Built a modular, scalable backend with **NestJS** and **TypeScript**, paired with a responsive **Next.js** frontend, role-based access control (RBAC), and AI-assisted ticket classification.
+- **DevOps & Deployment:** Containerized services with **Docker** and automated build/test workflows via **GitHub Actions**.
+
+---
+
+## Engineering Principles
+
+- **Safety & Blast Radius Control:** Review every Terraform plan, enforce least-privilege IAM, and validate changes in staging before production.
+- **Observability by Default:** Instrument services with actionable golden-signal metrics, structured logs, and clear runbooks.
+- **Automate Repeatable Work:** Eliminate manual operational toil using idempotent IaC and fail-fast Python/Bash tooling.
+- **Shift-Left Security:** Catch leaked secrets, misconfigurations, and vulnerable dependencies automatically inside CI pipelines.
+
+---
+
+## Currently Exploring
+
+- **AWS Certified SysOps Administrator – Associate** concepts & production operations
+- Advanced **Kubernetes** networking, ingress controllers, and policy enforcement
+- **FinOps** & cloud cost optimization strategies on AWS
+- Distributed systems reliability & incident response engineering
+
+---
+
+## GitHub Activity
+
+<div align="center">
+  <img alt="Contribution Calendar" src="https://ghchart.rshah.org/16a34a/HossamElnagar" />
+  <br /><br />
+  <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=HossamElnagar&theme=dark&hide_border=true&ring=16a34a&fire=16a34a&currStreakLabel=16a34a&date_format=%5BY%20%5DM.%20j" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Open to Cloud, DevOps, and Platform Engineering opportunities — feel free to reach out via <a href="mailto:hossam7009@gmail.com">Email</a> or <a href="https://www.linkedin.com/in/hossam-hassan-b632933a5/">LinkedIn</a>.</sub>
+</div>
