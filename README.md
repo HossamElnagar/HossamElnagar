@@ -9,7 +9,7 @@
 [![Email](https://img.shields.io/badge/Email-hossam7009%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hossam7009@gmail.com)
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&size=19&duration=2500&pause=800&color=16a34a&center=true&vCenter=true&width=760&lines= +Building+resilient+cloud+infrastructure%2C+CI%2FCD+pipelines+%26+scalable+APIs.;AWS+%7C+Terraform+%7C+Kubernetes+(EKS)+%7C+Docker+%7C+NestJS+%26+Next.js" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&size=19&duration=2500&pause=800&color=16a34a&center=true&vCenter=true&width=760&lines=Building+resilient+cloud+infrastructure%2C+CI%2FCD+pipelines+%26+scalable+APIs.;AWS+%7C+Terraform+%7C+Kubernetes+(EKS)+%7C+Docker+%7C+NestJS+%26+Next.js" alt="Typing Animation" />
 </p>
 
 <p>
